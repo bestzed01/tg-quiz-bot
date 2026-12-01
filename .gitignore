@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+
+# Secrets — never commit your real token
+.env
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
